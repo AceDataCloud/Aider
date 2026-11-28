@@ -5,7 +5,7 @@
 ## 注册、通用应用与专用 Token
 
 1. 打开 [Ace Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_readme_zh_signup) 注册并登录。
-2. 进入通用应用（General application），没有则先初始化。复制现有 API Token，或点击管理密钥→创建，命名为 `Aider`。
+2. 进入通用应用（General application）。复制现有 API Token，或点击管理密钥→创建，命名为 `Aider`。
 3. 核对所选聊天模型的 API 权限、用量限制、过期时间、余额和 [当前价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_readme_zh_pricing)。不要用平台管理 Token，也不加 `Bearer `。
 
 ![复制Key或进入管理密钥，真实值已遮挡](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)

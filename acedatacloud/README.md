@@ -13,7 +13,7 @@ The separately named `acedatacloud-aider` candidate wheel is public on GitHub Re
 ## Register and create a token
 
 1. [Register/sign in → Applications](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_readme_signup).
-2. Open **General application**, or initialize it if it does not exist. Copy the API token, or choose **Manage Keys → Create** for a token named `Aider`.
+2. Open **General application**. Copy the API token, or choose **Manage Keys → Create** for a token named `Aider`.
 3. Check Chat Completions/model access, expiry, usage restrictions and balance. [Read current prices](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_readme_pricing) before sending a coding request.
 
 ![Copy the API token or open Manage Keys; real values are redacted](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
