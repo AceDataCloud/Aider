@@ -16,8 +16,7 @@ OpenRouter credentials.
 {% include install.md %}
 
 1. [Register or sign in to Ace Data Cloud](https://platform.acedata.cloud/console/applications?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_docs_signup).
-2. Open **Applications → General application**. If it does not exist, initialize
-   the General application first. Copy its API token or open **Manage Keys** to
+2. Open **Applications → General application**. Copy its API token or open **Manage Keys** to
    create a dedicated token named `Aider`.
 3. Check your account's model access, token expiration, allowed APIs, balance and
    [current prices](https://platform.acedata.cloud/models?utm_source=opensource&utm_medium=referral&utm_campaign=evergreen&utm_content=aider_docs_pricing).
