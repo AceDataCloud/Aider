@@ -10,9 +10,7 @@
 
 ![复制Key或进入管理密钥，真实值已遮挡](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![创建独立Token](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-两图为 Ace 通用应用原图，来自 2026-10-08 SunoDify 源提交；图中 Dify tutorial 只是名称例子，此处填 Aider。允许 API 应按所选 Chat Completions 模型设置，不照抄 Suno 生成/查询接口。图片不是 Aider 设置界面，不证明调用成功。
+上图为 Ace 通用应用原图，来自 2026-10-08 SunoDify 源提交；允许 API 应按所选 Chat Completions 模型设置，不照抄 Suno 生成/查询接口。图片不是 Aider 设置界面，不证明调用成功。
 
 ## 在Ace候选版选择 Ace
 

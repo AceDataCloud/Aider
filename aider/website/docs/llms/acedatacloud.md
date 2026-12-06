@@ -25,13 +25,10 @@ OpenRouter credentials.
 
 ![Copy a token or open Manage Keys; credentials are redacted](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![Create an optional dedicated API token](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These are Ace Data Cloud's Applications/Key screenshots (source commit dated
+This is Ace Data Cloud's Applications screenshot (source commit dated
 2026-10-08), published in its
-Suno integration guide and reused for the shared key workflow. They are not
-aider settings or evidence of a model request. The name `Dify tutorial` in the
-original screenshot is an example; use `Aider` for your dedicated token. Choose Chat Completions access
+Suno integration guide and reused for the shared key workflow. It is not
+aider settings or evidence of a model request. Choose Chat Completions access
 for aider, not the Suno generation/task APIs used in the original tutorial.
 
 Use the API token string, without `Bearer ` or quotation marks. A platform
