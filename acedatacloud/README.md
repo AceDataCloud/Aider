@@ -18,9 +18,7 @@ The separately named `acedatacloud-aider` candidate wheel is public on GitHub Re
 
 ![Copy the API token or open Manage Keys; real values are redacted](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png)
 
-![Create a separate token](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These are original Ace Applications screenshots from source commit dated 2026-10-08, reused from SunoDify. The example name `Dify tutorial` is not a required value: use `Aider`. Restrict to the Chat Completions API used by your selected coding model, not the Suno APIs in the original tutorial. Copy only the token string; do not add `Bearer ` or use a platform management token.
+This is an original Ace Applications screenshot from source commit dated 2026-10-08, reused from SunoDify. Restrict to the Chat Completions API used by your selected coding model, not the Suno APIs in the original tutorial. Copy only the token string; do not add `Bearer ` or use a platform management token.
 
 ## Native selector in the Ace candidate
 
